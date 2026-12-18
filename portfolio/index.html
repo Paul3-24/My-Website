@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of John Paul Gamo, BS Computer Science student at BISU Candijay Campus.">
+  <title>John Paul Gamo | Personal Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="#home" class="logo">JP<span>.</span>Gamo</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <p class="greeting">Hello! Welcome to My Personal Portfolio.</p>
+          <h1>I'm <span class="highlight">John Paul Gamo</span></h1>
+          <h2 class="subtitle">BS Computer Science Student</h2>
+          <p>
+            I am a Computer Science student at Bohol Island State University – Candijay Campus
+            who enjoys building websites, solving problems with code, and learning
+            new technologies every day.
+          </p>
+          <div class="hero-buttons">
+            <a href="#about" class="btn btn-primary">About Me</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+
+        <figure class="hero-image reveal">
+          <img src="https://uploads.onecompiler.io/45bfhbhqg/1796977505473/my_profile.jpg" alt="Profile picture of John Paul Gamo" class="profile-pic">
+        </figure>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">Get to know me a little better</p>
+
+        <div class="about-grid">
+          <article class="card reveal">
+            <i class="fa-solid fa-user card-icon"></i>
+            <h3>Who I Am</h3>
+            <p>
+              Hi, I'm John Paul Gamo, a BS Computer Science student from Bohol, Philippines.
+              I am a friendly, hardworking, and curious person who likes to learn by doing.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <i class="fa-solid fa-laptop-code card-icon"></i>
+            <h3>My Interests</h3>
+            <p>
+              I am interested in technology, programming, and computer-related activities —
+              especially web development, databases, and exploring how software works behind the scenes.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <i class="fa-solid fa-bullseye card-icon"></i>
+            <h3>My Goals</h3>
+            <p>
+              My goal is to graduate with strong technical skills, become a professional
+              software or web developer, and create useful solutions that help my community.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Educational Background</h2>
+        <p class="section-subtitle">My learning journey so far</p>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="card timeline-card">
+              <span class="year">2024 – Present</span>
+              <h3>College</h3>
+              <p class="school">Bachelor of Science in Computer Science</p>
+              <p>Bohol Island State University (BISU) – Candijay Campus</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+            <div class="card timeline-card">
+              <span class="year">2022 – 2023</span>
+              <h3>Senior High School</h3>
+              <p class="school">Immaculate Academy of Duero, Bohol, Inc.</p>
+              <p>Strand: STEM</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-dot"><i class="fa-solid fa-book"></i></div>
+            <div class="card timeline-card">
+              <span class="year">2020 – 2021</span>
+              <h3>Junior High School</h3>
+              <p class="school">Immaculate Academy of Duero, Bohol, Inc.</p>
+              <p>San Pedro, Duero, Bohol</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-dot"><i class="fa-solid fa-pencil"></i></div>
+            <div class="card timeline-card">
+              <span class="year">2016 – 2017</span>
+              <h3>Elementary Education</h3>
+              <p class="school">Cabantian Elementary School</p>
+              <p>Cabantian, Guindulman, Bohol</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <p class="section-subtitle">Technologies and tools I work with</p>
+
+        <ul class="skills-grid">
+          <li class="skill-card reveal"><i class="fa-brands fa-html5"></i><span>HTML</span></li>
+          <li class="skill-card reveal"><i class="fa-brands fa-css3-alt"></i><span>CSS</span></li>
+          <li class="skill-card reveal"><i class="fa-brands fa-js"></i><span>JavaScript</span></li>
+          <li class="skill-card reveal"><i class="fa-brands fa-php"></i><span>PHP</span></li>
+          <li class="skill-card reveal"><i class="fa-solid fa-database"></i><span>MySQL / PostgreSQL</span></li>
+          <li class="skill-card reveal"><i class="fa-brands fa-java"></i><span>Java</span></li>
+          <li class="skill-card reveal"><i class="fa-brands fa-bootstrap"></i><span>Bootstrap / Tailwind CSS</span></li>
+          <li class="skill-card reveal"><i class="fa-brands fa-react"></i><span>React</span></li>
+          <li class="skill-card reveal"><i class="fa-solid fa-globe"></i><span>Basic Web Development</span></li>
+          <li class="skill-card reveal"><i class="fa-solid fa-server"></i><span>Database Management</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="hobbies" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">My Hobbies &amp; Interests</h2>
+        <p class="section-subtitle">What I enjoy doing in my free time</p>
+
+        <ul class="hobbies-grid">
+          <li class="card hobby-card reveal">
+            <i class="fa-solid fa-microchip"></i>
+            <h3>Exploring New Technologies</h3>
+            <p>Trying out new apps, gadgets, and tools.</p>
+          </li>
+          <li class="card hobby-card reveal">
+            <i class="fa-solid fa-code"></i>
+            <h3>Coding &amp; Programming</h3>
+            <p>Building small projects and practicing problem solving.</p>
+          </li>
+          <li class="card hobby-card reveal">
+            <i class="fa-solid fa-gamepad"></i>
+            <h3>Playing Online Games</h3>
+            <p>Relaxing and teaming up with friends online.</p>
+          </li>
+          <li class="card hobby-card reveal">
+            <i class="fa-solid fa-film"></i>
+            <h3>Watching Movies & Vlogs</h3>
+            <p>Enjoying other genre of films and youtube vlogs.</p>
+          </li>
+          <li class="card hobby-card reveal">
+            <i class="fa-solid fa-headphones"></i>
+            <h3>Listening to Music</h3>
+            <p>Music keeps me focused while studying and coding.</p>
+          </li>
+          <li class="card hobby-card reveal">
+            <i class="fa-solid fa-lightbulb"></i>
+            <h3>Learning New Skills</h3>
+            <p>Taking online tutorials and short courses.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact Information</h2>
+        <p class="section-subtitle">Feel free to reach out to me</p>
+
+        <address class="contact-grid">
+          <a href="mailto:johnpaulgamo7@gmail.com" class="card contact-card reveal">
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Email</h3>
+            <p>johnpaulgamo7@gmail.com</p>
+          </a>
+          <a href="https://www.facebook.com/johnpaul.gamo.1" target="_blank" rel="noopener" class="card contact-card reveal">
+            <i class="fa-brands fa-facebook"></i>
+            <h3>Facebook</h3>
+            <p>facebook.com/johnpaul.gamo.1</p>
+          </a>
+          <a href="https://github.com/Paul3-24" target="_blank" rel="noopener" class="card contact-card reveal">
+            <i class="fa-brands fa-github"></i>
+            <h3>GitHub</h3>
+            <p>github.com/Paul3-24</p>
+          </a>
+        </address>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> John Paul Gamo. All rights reserved.</p>
+    <a href="#home" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
