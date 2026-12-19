@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<rect width="800" height="1000" fill="#E8DCC8"/>
+<circle cx="400" cy="390" r="150" fill="#789078" opacity=".55"/>
+<path d="M130 1000c0-190 120-330 270-330s270 140 270 330z" fill="#789078" opacity=".55"/>
+<text x="400" y="905" text-anchor="middle" font-family="'DM Sans',Arial,sans-serif" font-size="30" font-weight="700" fill="#073B2F">Your photo goes here</text>
+<text x="400" y="945" text-anchor="middle" font-family="'DM Sans',Arial,sans-serif" font-size="22" fill="#252B27" opacity=".75">Replace images/profile.jpg</text>
+</svg>
